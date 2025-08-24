@@ -1,0 +1,668 @@
+[
+    {
+        "model": "libary.Author",
+        "pk": 1,
+        "fields": {
+            "name": "J.K. Rowling",
+            "biography": "British author and creator of the Harry Potter fantasy series."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 2,
+        "fields": {
+            "name": "Stephen King",
+            "biography": "American author of horror, supernatural fiction, suspense, crime, and fantasy novels."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 3,
+        "fields": {
+            "name": "Jane Austen",
+            "biography": "English novelist known primarily for her six major novels, which interpret, critique and comment upon the British landed gentry at the end of the 18th century."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 4,
+        "fields": {
+            "name": "George Orwell",
+            "biography": "English novelist, essayist, journalist, and critic. His work is characterized by lucid prose, biting social criticism, and opposition to totalitarianism."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 5,
+        "fields": {
+            "name": "Agatha Christie",
+            "biography": "English writer known for her 66 detective novels and 14 short story collections, particularly those featuring Hercule Poirot and Miss Marple."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 6,
+        "fields": {
+            "name": "Isaac Asimov",
+            "biography": "American writer and professor of biochemistry. He was a prolific writer, who wrote or edited more than 500 books and an estimated 90,000 letters and postcards."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 7,
+        "fields": {
+            "name": "Toni Morrison",
+            "biography": "American novelist, essayist, book editor, and college professor. Her first novel, The Bluest Eye, was published in 1970."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 8,
+        "fields": {
+            "name": "Haruki Murakami",
+            "biography": "Japanese writer. His books and stories have been bestsellers in Japan and around the world, with his work being translated into more than 50 languages."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 9,
+        "fields": {
+            "name": "Gabriel García Márquez",
+            "biography": "Colombian novelist, short-story writer, screenwriter, and journalist, known for his novels One Hundred Years of Solitude and Love in the Time of Cholera."
+        }
+    },
+    {
+        "model": "libary.Author",
+        "pk": 10,
+        "fields": {
+            "name": "Mary Shelley",
+            "biography": "English novelist who wrote the Gothic novel Frankenstein; or, The Modern Prometheus, which is considered an early example of science fiction."
+        }
+    },
+
+
+
+    {
+        "model": "libary.Book",
+        "pk": 1,
+        "fields": {
+            "title": "1984",
+            "author": 4,
+            "isbn": "978-0451524935",
+            "price": "10.50",
+            "Book_pages": "328.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 2,
+        "fields": {
+            "title": "Frankenstein",
+            "author": 10,
+            "isbn": "978-0486282124",
+            "price": "7.99",
+            "Book_pages": "280.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 3,
+        "fields": {
+            "title": "The Hobbit",
+            "author": 4,
+            "isbn": "978-0547928227",
+            "price": "15.75",
+            "Book_pages": "310.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 4,
+        "fields": {
+            "title": "The Stand",
+            "author": 2,
+            "isbn": "978-0385199577",
+            "price": "22.00",
+            "Book_pages": "1152.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 5,
+        "fields": {
+            "title": "Fahrenheit 451",
+            "author": 6,
+            "isbn": "978-1451673319",
+            "price": "11.25",
+            "Book_pages": "249.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 6,
+        "fields": {
+            "title": "The Alchemist",
+            "author": 9,
+            "isbn": "978-0061120084",
+            "price": "9.99",
+            "Book_pages": "208.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 7,
+        "fields": {
+            "title": "Kafka on the Shore",
+            "author": 8,
+            "isbn": "978-1400079278",
+            "price": "18.50",
+            "Book_pages": "464.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 8,
+        "fields": {
+            "title": "One Hundred Years of Solitude",
+            "author": 9,
+            "isbn": "978-0060883287",
+            "price": "14.99",
+            "Book_pages": "417.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 9,
+        "fields": {
+            "title": "To Kill a Mockingbird",
+            "author": 7,
+            "isbn": "978-006112258",
+            "price": "13.00",
+            "Book_pages": "324.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 10,
+        "fields": {
+            "title": "The Da Vinci Code",
+            "author": 2,
+            "isbn": "978-0307474278",
+            "price": "19.95",
+            "Book_pages": "464.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 11,
+        "fields": {
+            "title": "The Shining",
+            "author": 2,
+            "isbn": "978-0307743657",
+            "price": "16.50",
+            "Book_pages": "447.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 12,
+        "fields": {
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "author": 1,
+            "isbn": "978-0439708180",
+            "price": "14.99",
+            "Book_pages": "309.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 13,
+        "fields": {
+            "title": "The Chronicles of Narnia",
+            "author": 4,
+            "isbn": "978-0064404990",
+            "price": "21.50",
+            "Book_pages": "767.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 14,
+        "fields": {
+            "title": "The Murder on the Orient Express",
+            "author": 5,
+            "isbn": "978-0062693662",
+            "price": "9.00",
+            "Book_pages": "256.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 15,
+        "fields": {
+            "title": "The Girl with the Dragon Tattoo",
+            "author": 2,
+            "isbn": "978-0307474279",
+            "price": "17.99",
+            "Book_pages": "644.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 16,
+        "fields": {
+            "title": "Wuthering Heights",
+            "author": 3,
+            "isbn": "978-0141439556",
+            "price": "8.50",
+            "Book_pages": "368.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 17,
+        "fields": {
+            "title": "Brave New World",
+            "author": 4,
+            "isbn": "978-0060850524",
+            "price": "12.99",
+            "Book_pages": "268.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 18,
+        "fields": {
+            "title": "The Great Gatsby",
+            "author": 7,
+            "isbn": "978-0743273565",
+            "price": "11.00",
+            "Book_pages": "180.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 19,
+        "fields": {
+            "title": "Foundation",
+            "author": 6,
+            "isbn": "978-0553808753",
+            "price": "16.00",
+            "Book_pages": "255.00"
+        }
+    },
+    {
+        "model": "libary.Book",
+        "pk": 20,
+        "fields": {
+            "title": "Sense and Sensibility",
+            "author": 3,
+            "isbn": "978-0141439512",
+            "price": "9.50",
+            "Book_pages": "409.00"
+        }
+    },
+
+     {
+        "model": "libary.Member",
+        "pk": 1,
+        "fields": {
+            "name": "Jane",
+            "email": "jane@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 2,
+        "fields": {
+            "name": "John",
+            "email": "john@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 3,
+        "fields": {
+            "name": "Alex",
+            "email": "alex@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 4,
+        "fields": {
+            "name": "Sarah",
+            "email": "sarah@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 5,
+        "fields": {
+            "name": "Sujon",
+            "email": "sujon@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 6,
+        "fields": {
+            "name": "Maria",
+            "email": "maria@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 7,
+        "fields": {
+            "name": "David",
+            "email": "david@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 8,
+        "fields": {
+            "name": null,
+            "email": "member8@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 9,
+        "fields": {
+            "name": "Priya",
+            "email": "priya@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 10,
+        "fields": {
+            "name": "Omar",
+            "email": "omar@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 11,
+        "fields": {
+            "name": "Nadia",
+            "email": "nadia@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 12,
+        "fields": {
+            "name": "Chris",
+            "email": "chris@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 13,
+        "fields": {
+            "name": "Sofia",
+            "email": "sofia@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 14,
+        "fields": {
+            "name": null,
+            "email": "member14@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 15,
+        "fields": {
+            "name": "Kevin",
+            "email": "kevin@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 16,
+        "fields": {
+            "name": "Liam",
+            "email": "liam@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 17,
+        "fields": {
+            "name": "Zoe",
+            "email": "zoe@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 18,
+        "fields": {
+            "name": "Mia",
+            "email": "mia@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 19,
+        "fields": {
+            "name": "Leo",
+            "email": "leo@example.com"
+        }
+    },
+    {
+        "model": "libary.Member",
+        "pk": 20,
+        "fields": {
+            "name": "Aisha",
+            "email": "aisha@example.com"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 1,
+        "fields": {
+            "book": 12,
+            "member": 1,
+            "borrow_date": "2025-01-10",
+            "return_date": "2025-01-25"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 2,
+        "fields": {
+            "book": 4,
+            "member": 5,
+            "borrow_date": "2025-01-15",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 3,
+        "fields": {
+            "book": 1,
+            "member": 9,
+            "borrow_date": "2025-01-20",
+            "return_date": "2025-02-05"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 4,
+        "fields": {
+            "book": 14,
+            "member": 3,
+            "borrow_date": "2025-01-28",
+            "return_date": "2025-02-14"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 5,
+        "fields": {
+            "book": 7,
+            "member": 15,
+            "borrow_date": "2025-02-02",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 6,
+        "fields": {
+            "book": 19,
+            "member": 2,
+            "borrow_date": "2025-02-11",
+            "return_date": "2025-02-21"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 7,
+        "fields": {
+            "book": 16,
+            "member": 11,
+            "borrow_date": "2025-02-15",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 8,
+        "fields": {
+            "book": 2,
+            "member": 6,
+            "borrow_date": "2025-02-18",
+            "return_date": "2025-03-01"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 9,
+        "fields": {
+            "book": 18,
+            "member": 20,
+            "borrow_date": "2025-02-22",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 10,
+        "fields": {
+            "book": 5,
+            "member": 12,
+            "borrow_date": "2025-03-05",
+            "return_date": "2025-03-16"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 11,
+        "fields": {
+            "book": 8,
+            "member": 1,
+            "borrow_date": "2025-03-10",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 12,
+        "fields": {
+            "book": 15,
+            "member": 8,
+            "borrow_date": "2025-03-15",
+            "return_date": "2025-03-28"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 13,
+        "fields": {
+            "book": 3,
+            "member": 16,
+            "borrow_date": "2025-04-01",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 14,
+        "fields": {
+            "book": 10,
+            "member": 7,
+            "borrow_date": "2025-04-05",
+            "return_date": "2025-04-19"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 15,
+        "fields": {
+            "book": 9,
+            "member": 10,
+            "borrow_date": "2025-04-12",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 16,
+        "fields": {
+            "book": 20,
+            "member": 13,
+            "borrow_date": "2025-04-20",
+            "return_date": "2025-05-05"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 17,
+        "fields": {
+            "book": 17,
+            "member": 19,
+            "borrow_date": "2025-05-01",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 18,
+        "fields": {
+            "book": 6,
+            "member": 14,
+            "borrow_date": "2025-05-08",
+            "return_date": "2025-05-22"
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 19,
+        "fields": {
+            "book": 11,
+            "member": 18,
+            "borrow_date": "2025-05-15",
+            "return_date": null
+        }
+    },
+    {
+        "model": "libary.Borrow_Record_Book",
+        "pk": 20,
+        "fields": {
+            "book": 13,
+            "member": 2,
+            "borrow_date": "2025-05-20",
+            "return_date": "2025-06-03"
+        }
+    }
+
+
+]
